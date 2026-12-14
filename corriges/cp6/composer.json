@@ -1,0 +1,12 @@
+{
+    "name": "eden-school/eden-shop",
+    "description": "Projet fil rouge du cours POO en PHP",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "EdenShop\\": "src/"
+        }
+    }
+}
