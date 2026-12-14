@@ -31,9 +31,6 @@ Les options `-d` affichent toutes les erreurs dans la page : les étapes 0 et 1 
 | etape-09 | Namespaces, autoload, JSON | Catalogue chargé depuis `produits.json`, fichiers chargés automatiquement |
 | etape-10 | Tout ensemble + session | Une vraie boutique : boutons « Ajouter au panier », « Vider » |
 
-## Corrigés des cas pratiques
-
-Dans `corriges/cp1` à `corriges/cp6` (http://localhost:8000/corriges/cp1/ …).
 
 ## Composer (étape 9)
 
