@@ -1,9 +1,0 @@
-[
-    { "type": "physique", "nom": "T-shirt Eden", "prix": 19.9, "poids": 0.2 },
-    { "type": "physique", "nom": "Mug Eden", "prix": 9.5, "poids": 0.4 },
-    { "type": "physique", "nom": "Casquette Eden", "prix": 15, "poids": 0.15 },
-    { "type": "physique", "nom": "Sweat Eden", "prix": 39, "poids": 0.6 },
-    { "type": "numerique", "nom": "E-book « PHP facile »", "prix": 12, "format": "PDF" },
-    { "type": "numerique", "nom": "Formation POO en 2 h", "prix": 49, "format": "MP4" },
-    { "type": "billet", "nom": "Concert Eden Live", "prix": 35, "date": "2027-03-12", "lieu": "Paris" }
-]
